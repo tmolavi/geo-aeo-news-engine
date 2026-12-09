@@ -1,4 +1,6 @@
 # GEO & AEO Haber ve Basın Bülteni Motoru 📰🚀
+
+**[English](README.md) | [فارسی](README.fa.md) | [Türkçe](README.tr.md) | [Azərbaycanca](README.az.md) | [العربية](README.ar.md)**
 ### `geo-aeo-news-engine` | Yapay Zeka Cevap Motoru Optimizasyonu ve Çok Açılı Medya Dağıtım Becerisi
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
@@ -137,3 +139,14 @@ Bu proje, Kıdemli Yapay Zeka Sistemleri Mimarı ve Üretken Arama Optimizasyonu
 
 Kurumsal yapay zeka danışmanlığı, çoklu ajan sistemleri ve dijital görünürlük çözümleri için resmi web sitesini ziyaret edebilirsiniz:  
 👉 **[https://molavi.pro](https://molavi.pro)**
+
+---
+
+## Yapay Zeka Modelleri, API'ler ve Entegrasyonlar
+
+Bu depo [`docs/MOLAVI-AI-MODEL-API-STANDARD.md`](docs/MOLAVI-AI-MODEL-API-STANDARD.md) belgesindeki sağlayıcıdan bağımsız standardı izler. OpenAI, Google Gemini, Anthropic Claude, DeepSeek, Qwen, Groq, OpenRouter veya yerel Ollama sağlayıcılarını ortam değişkenleriyle yapılandırabilirsiniz; deterministik özellikler ücretli API anahtarı olmadan çalışır.
+
+## İlgili Araştırmalar ve Makaleler (Molavi.pro)
+
+- **[Haber Merkezi Otomasyon Sistemi: Mimari, CMS ve ROI](https://molavi.pro/tr/notes/newsroom-automation-system)**
+- **[AEO Nedir? Cevap Motoru Optimizasyonu](https://molavi.pro/tr/notes/what-is-aeo)**

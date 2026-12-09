@@ -1,4 +1,6 @@
 # موتور بازنویسی خبری و رپرتاژ مطبوعاتی با رویکرد GEO و AEO 📰🚀
+
+**[English](README.md) | [فارسی](README.fa.md) | [Türkçe](README.tr.md) | [Azərbaycanca](README.az.md) | [العربية](README.ar.md)**
 ### `geo-aeo-news-engine` | مهارت استنادی هوش مصنوعی و سندیکای رسانه‌ای
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
@@ -138,3 +140,14 @@ geo-aeo-news-engine/
 
 جهت دریافت مشاوره‌های تخصصی در حوزه هوش مصنوعی سازمانی، پیاده‌سازی ایجنت‌ها و تقویت حضور برند در موتورهای هوش مصنوعی به وب‌سایت رسمی مراجعه فرمایید:  
 👉 **[https://molavi.pro](https://molavi.pro)**
+
+---
+
+## مدل‌های هوش مصنوعی، APIها و یکپارچه‌سازی‌ها
+
+این مخزن از معماری مستقل از ارائه‌دهنده در سند [`docs/MOLAVI-AI-MODEL-API-STANDARD.md`](docs/MOLAVI-AI-MODEL-API-STANDARD.md) پیروی می‌کند. می‌توانید ارائه‌دهندگان OpenAI، Google Gemini، Anthropic Claude، DeepSeek، Qwen، Groq، OpenRouter یا Ollama محلی را از طریق متغیرهای محیطی تنظیم کنید و قابلیت‌های قطعی بدون کلید پولی اجرا می‌شوند.
+
+## پژوهش‌ها و مقالات مرتبط در Molavi.pro
+
+- **[سیستم اتوماسیون تحریریه خبر: اتصال وردپرس و بازگشت سرمایه](https://molavi.pro/fa/notes/newsroom-automation-system)**
+- **[AEO چیست؟ بهینه‌سازی برای موتورهای پاسخ](https://molavi.pro/fa/notes/what-is-aeo)**

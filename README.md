@@ -1,4 +1,6 @@
 # GEO & AEO News Media PR Engine 📰🚀
+
+**[English](README.md) | [فارسی](README.fa.md) | [Türkçe](README.tr.md) | [Azərbaycanca](README.az.md) | [العربية](README.ar.md)**
 ### Generative Engine Optimization (GEO) & Answer Engine Optimization (AEO) Syndication Engine
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
@@ -147,3 +149,13 @@ Part of the **Molavi AI Engineering Ecosystem**:
 Developed by **Taghi Molavi** — [molavi.pro](https://molavi.pro)  
 Distributed under the open-source [MIT License](LICENSE).
 
+---
+
+## AI Models, APIs & Integrations
+
+This repository follows the provider-agnostic architecture defined in [`docs/MOLAVI-AI-MODEL-API-STANDARD.md`](docs/MOLAVI-AI-MODEL-API-STANDARD.md). You can configure OpenAI, Google Gemini, Anthropic Claude, DeepSeek, Qwen, Groq, Cerebras, Mistral, OpenRouter, or local Ollama via environment variables without modifying core logic, and deterministic features run with zero paid API keys.
+
+## Related Research & Articles
+
+- **[Newsroom Automation System: Architecture, CMS & ROI](https://molavi.pro/notes/newsroom-automation-system)**
+- **[What Is AEO? Answer Engine Optimization Explained](https://molavi.pro/notes/what-is-aeo)**
